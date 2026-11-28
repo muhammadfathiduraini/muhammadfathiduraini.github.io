@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace YOUR-DOMAIN.com with your registered domain before publishing.
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://muhammadfathiduraini.github.io/sitemap.xml
